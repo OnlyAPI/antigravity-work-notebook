@@ -1,0 +1,6 @@
+node_modules/
+ui-src/dist/
+.DS_Store
+Thumbs.db
+*.log
+.work-notebook.json

@@ -1,0 +1,14 @@
+{
+  "name": "work-notebook",
+  "displayName": "Work Notebook",
+  "version": "1.0.0",
+  "description": "A minimal local-first Markdown notebook plugin for Google Antigravity with a sidebar UI, 2-level folders, preview/edit/split modes, and MCP tools for any Agent or Skill workflow.",
+  "logo": "assets/logo.svg",
+  "repository": "https://github.com/OnlyAPI/antigravity-work-notebook",
+  "homepage": "https://github.com/OnlyAPI/antigravity-work-notebook",
+  "suggestedPrompts": [
+    "Open Work Notebook",
+    "List all notes in my notebook",
+    "Save this note into my notebook"
+  ]
+}

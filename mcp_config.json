@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "work-notebook": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/server/server.mjs",
+        "--data_dir=${PLUGIN_DATA}"
+      ]
+    }
+  }
+}
